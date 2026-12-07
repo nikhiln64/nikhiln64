@@ -12,10 +12,10 @@ A soft spot for well-designed state machines.
 <!--ACTIVITY:START-->
 | repo | contribution | status |
 |:---|:---|---:|
-| `apache/shenyu` | [fix: NPE in AbstractLogCollector.desensitizeShenyuRequestLog on null boxed Integer/Long](https://github.com/apache/shenyu/pull/6899) | 🟣 `merged · 24d` |
-| `apache/pulsar` | [\[fix\]\[ml\] Prevent a durable cursor reset from being silently discarded by concurrent m](https://github.com/apache/pulsar/pull/26318) | 🔴 `closed · 46d` |
-| `conductor-oss/conductor` | [Convert failedWorkflow input to a Map so nested references resolve](https://github.com/conductor-oss/conductor/pull/1292) | 🟣 `merged · 81d` |
-| `apolloconfig/apollo` | [feat(portal): support configurable OIDC username claim for user identity](https://github.com/apolloconfig/apollo/pull/5655) | 🟣 `merged · 85d` |
+| `apache/shenyu` | [fix: NPE in AbstractLogCollector.desensitizeShenyuRequestLog on null boxed Integer/Long](https://github.com/apache/shenyu/pull/6899) | 🟣 `merged · 25d` |
+| `apache/pulsar` | [\[fix\]\[ml\] Prevent a durable cursor reset from being silently discarded by concurrent m](https://github.com/apache/pulsar/pull/26318) | 🔴 `closed · 47d` |
+| `conductor-oss/conductor` | [Convert failedWorkflow input to a Map so nested references resolve](https://github.com/conductor-oss/conductor/pull/1292) | 🟣 `merged · 82d` |
+| `apolloconfig/apollo` | [feat(portal): support configurable OIDC username claim for user identity](https://github.com/apolloconfig/apollo/pull/5655) | 🟣 `merged · 86d` |
 <!--ACTIVITY:END-->
 
 ### Stack
